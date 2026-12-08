@@ -1,1 +1,1 @@
-console.log("Original massage");
+console.log("Message from Main");
